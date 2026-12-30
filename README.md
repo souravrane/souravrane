@@ -1,102 +1,51 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Sourav%20Rane&fontSize=50&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Distributed%20Systems%20%7C%20GenAI%20Builder&descAlignY=55&descAlign=50)
+<a href="https://www.souravrane.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Sourav Rane, Senior AI/ML Engineer, Bengaluru, India. I turn AI into measurable business outcomes.">
+  </picture>
+</a>
 
-👋 Hi, I’m **Sourav Rane**  
-🚀 Software Engineer | ⚡ Distributed Systems & Platform Engineering | 🤖 GenAI Experimenter  
+### Hi, I'm Sourav Rane. I take AI from pilot to company-wide practice.
 
-🌍 Based in **Bangalore, India**  
-🌐 Portfolio: **[souravrane.com](https://souravrane.vercel.app/)**  
-✉️ Email: **souravrane112@gmail.com**
+I'm a Senior AI/ML Engineer in Bengaluru. I build agents, RAG systems and AI platforms, and work with leadership to get them used.
 
----
+**[See my portfolio →](https://www.souravrane.com)** &nbsp;·&nbsp; [souravrane112@gmail.com](mailto:souravrane112@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/souravrane)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?size=22&pause=800&width=650&lines=Building+Distributed+Systems;Scaling+Microservices+Reliably;Designing+Developer+Platforms;Exploring+MCP+and+GenAI+Integrations)](https://github.com/DenverCoder1/readme-typing-svg)
+## Products I've shipped
 
----
+Over my career so far, I've shipped these at Sasken and WiseTech Global. Pick a card for the full story.
 
-## 🌱 What I’m Currently Working On
-- 🔧 Designing **distributed, fault-tolerant integration systems**  
-- ⚡ Scaling microservices with **circuit breakers, failover, and idempotency**  
-- 🤖 Applying **Model Context Protocol (MCP)** to real-world engineering workflows  
-- 📈 Improving observability using metrics, tracing, SLA dashboards  
-- 🧪 Experimenting with **RAG, embeddings, and LLM-driven developer tools**
+<a href="https://www.souravrane.com/work/bi-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/bi-agent-dark.svg"><img src="assets/cards/bi-agent-light.svg" width="100%" alt="BI Agent, Sasken. Live in leadership reviews. Ask company data or any Excel file."></picture></a>
 
----
+<a href="https://www.souravrane.com/work/sales-crm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sales-crm-dark.svg"><img src="assets/cards/sales-crm-light.svg" width="100%" alt="AI-first Sales CRM, Sasken, key contributor. About $1M in growth opportunities and $60K saved. No manual data entry."></picture></a>
 
-## 🚀 Experience Highlights
+<a href="https://www.souravrane.com/work/claude-code-rollout"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/claude-code-rollout-dark.svg"><img src="assets/cards/claude-code-rollout-light.svg" width="100%" alt="Claude Code rollout, Sasken. From pilot to production in 5 weeks, for the whole engineering org."></picture></a>
 
-### 🟦 WiseTech Global — *Software Engineer* (2022–Present)
-- Architected a **distributed carrier integration platform**, scaling from 42 → 85 carriers across 8 regions with **99.2% uptime**  
-- Reduced integration latency by **50%** using **MCP-driven pipeline orchestration**  
-- Built fault-tolerant microservices with **circuit breakers + automated failover**, cutting incidents by **64%**  
-- Designed a JSON-RPC abstraction layer that reduced engineering cycles from **12 months → 6 months**  
-- Boosted integration success rate **75% → 92%** through observability, alerting, and SLA tracking  
-- Created platform-wide dev standards, reducing onboarding time by **40%**
+<a href="https://www.souravrane.com/work/carrier-adapter-framework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/carrier-framework-dark.svg"><img src="assets/cards/carrier-framework-light.svg" width="100%" alt="Carrier adapter framework, WiseTech Global. 80+ REST integrations. Adding a carrier takes 2 weeks, down from a month."></picture></a>
 
-### 🟧 Deloitte USI — *Software Engineer* (2020–2022)
-- Modernized frontend architecture (React + Next.js), enabling a **₹7.6M contract extension**  
-- Built REST APIs + Node.js backend for a telecom platform, increasing engagement by **20%**  
-- Migrated legacy systems to microservices, reducing deployment cycles from **bi-weekly → daily**  
-- Introduced TDD (Jest/Enzyme), reducing bugs by **25%**  
-- Delivered enterprise applications used by **50,000+ active users**
+## Built on my own time
 
-### 🟩 Unilever — *Data Science Intern*
-- Automated supply-chain forecasting  
-- Improved ML model accuracy by **15%** with tuning and feature improvements  
-
----
-
-## 🧠 Featured Projects
-- **Distributed Carrier Integration Platform (MCP)** — Real-world, production-grade system scaling across global regions  
-- **Support Desk System (MERN)** — End-to-end ticketing platform  
-- **Crown Clothing (React + Redux + Stripe)** — Ecommerce web app  
-
----
-
-## 🛠 Tech Stack
-
-### **Languages**
-`JavaScript` `Python` `C`
-
-### **Frontend**
-`React.js` `Next.js` `Redux` `Material UI` `Tailwind`
-
-### **Backend**
-`Node.js` `Express` `.NET Core` `FastAPI`
-
-### **Databases**
-`PostgreSQL` `MongoDB`
-
-### **AI / ML**
-`Transformers` `Embeddings` `RAG` `Llama 3.2` `LangChain` `Bedrock`
-
-### **DevOps / Cloud**
-`Docker` `AWS` `Azure` `CI/CD` `Jenkins`
-
----
-
-## 📊 GitHub Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=souravrane&theme=radical&hide_border=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=souravrane&layout=compact&theme=radical)  
-![Trophy](https://github-profile-trophy.vercel.app/?username=souravrane&theme=onedark)
-
----
-
-## 🎯 Beyond Code
-- 🏸 **Badminton** – Competitive, state-level aspirant  
-- 🏍️ **Motorcycling** – Highway rides & solo exploration  
-- ☕ **Café Explorer** – Mapping Bangalore’s best coffee spots  
-
----
-
-## 🌐 Connect with Me
-<p align="left">
-<a href="https://github.com/souravrane" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a>
-<a href="https://www.linkedin.com/in/souravrane" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
+<p align="center">
+  <a href="https://www.souravrane.com/work/hikari-beam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hikari-beam-dark.svg"><img src="assets/cards/hikari-beam-light.svg" width="32%" alt="Hikari Beam: browser to browser file streaming"></picture></a>
+  <a href="https://www.souravrane.com/work/tune-seek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tune-seek-dark.svg"><img src="assets/cards/tune-seek-light.svg" width="32%" alt="Tune Seek: names a song in under a second"></picture></a>
+  <a href="https://www.souravrane.com/work/monitsu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/monitsu-dark.svg"><img src="assets/cards/monitsu-light.svg" width="32%" alt="Monitsu: log a spend in 3 seconds"></picture></a>
 </p>
 
----
+- **[Hikari Beam](https://www.souravrane.com/work/hikari-beam)** streams files straight from one browser to another, with no copy kept on a server. [Try it](https://hikari-beam.onrender.com) · [Code](https://github.com/souravrane/hikari-beam)
+- **[Tune Seek](https://www.souravrane.com/work/tune-seek)** names a song from a short clip in under a second, using audio fingerprints. [Code](https://github.com/souravrane/tune-seek)
+- **[Monitsu](https://www.souravrane.com/work/monitsu)** logs a spend in 3 seconds, without reading your bank, SMS or inbox. Invite only for now.
 
-💡 Always open to discussing **distributed architecture**, **microservices at scale**, and **GenAI for real engineering workflows**.  
-📬 Feel free to reach out for **collaboration, mentoring, or tech discussions**.
+## Track record
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
+| Company | Role | When |
+| :-- | :-- | :-- |
+| **Sasken Technologies** | Senior AI/ML Engineer | Dec 2025 – now |
+| **WiseTech Global** | Software Engineer | Nov 2022 – Jul 2025 |
+| **Deloitte USI** | Software Engineer | Jan 2020 – Oct 2022 |
+| **Unilever** | Data Scientist Intern | Jan 2019 – Dec 2019 |
+
+**Tools I reach for:** LLMs, agents, RAG, MCP, Claude Code, LLM gateways, AI observability, Python, JavaScript, React, FastAPI
+
+## Say hello
+
+Always happy to swap notes on agents, RAG and getting AI used across a company: [souravrane112@gmail.com](mailto:souravrane112@gmail.com)
